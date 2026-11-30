@@ -10,6 +10,7 @@ const categoryID: Record<string, string> = {
   Drilling: "Pengeboran",
   Installation: "Instalasi",
   Consultation: "Konsultasi",
+  "Water Treatment": "Pengolahan Air",
   Permitting: "Perizinan",
 };
 

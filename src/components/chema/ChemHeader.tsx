@@ -30,7 +30,7 @@ export default function ChemHeader() {
         { name: language === "EN" ? "Ground Water Investigation" : "Investigasi Air Tanah", href: "/#services-investigation" },
         { name: language === "EN" ? "Deep Well Drilling" : "Pengeboran Sumur Dalam", href: "/#services-drilling" },
         { name: language === "EN" ? "Well Installation & Casing" : "Instalasi & Casing Sumur", href: "/#services-casing" },
-        { name: language === "EN" ? "Technical Consultation" : "Konsultasi Teknis", href: "/#services-consultation" },
+        { name: language === "EN" ? "Reverse Osmosis Water Filter" : "Filter Air Reverse Osmosis", href: "/#services-ro" },
         { name: "SIPA", href: "/#services-sipa" },
         { name: "NPWPD ABT", href: "/#services-npwpd" },
       ],

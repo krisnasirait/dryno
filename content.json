@@ -255,9 +255,9 @@
       "EN": "Typical Casing Specifications",
       "ID": "Spesifikasi Casing Standar"
     },
-    "modalConsultation": {
-      "EN": "Key Consultation Areas",
-      "ID": "Topik Utama Konsultasi"
+    "modalSolutions": {
+      "EN": "Our solutions include",
+      "ID": "Solusi kami mencakup"
     },
     "modalCta": {
       "EN": "Discuss This Service",
@@ -423,13 +423,13 @@
       }
     },
     {
-      "id": "consultation",
+      "id": "ro",
       "number": "04",
       "name": {
-        "EN": "Technical Consultation",
-        "ID": "Konsultasi Teknis Air Tanah"
+        "EN": "Reverse Osmosis Water Filter",
+        "ID": "Filter Air Reverse Osmosis"
       },
-      "category": "Consultation",
+      "category": "Water Treatment",
       "priceLabel": {
         "EN": "Pricing",
         "ID": "Harga"
@@ -439,37 +439,31 @@
         "ID": "Penawaran khusus"
       },
       "shortDesc": {
-        "EN": "Expert technical guidance and strategic project planning for ground water solutions.",
-        "ID": "Bimbingan teknis ahli dan perencanaan strategis untuk sistem pasokan air mandiri properti."
+        "EN": "Advanced water filtration designed to improve water quality for villas, hotels, resorts, and commercial properties.",
+        "ID": "Filtrasi air canggih untuk meningkatkan kualitas air bagi vila, hotel, resor, dan properti komersial."
       },
       "fullDesc": {
-        "EN": "Technical consultation for projects requiring groundwater solutions. Our hydrogeology team covers feasibility, salinity-risk mitigation in coastal zones, drilling strategy, and budgeting for private, commercial, and industrial developments.",
-        "ID": "Konsultasi teknis bagi proyek properti, resor, dan komersial yang memerlukan solusi pasokan air tanah. Tim kami mendampingi studi kelayakan, mitigasi risiko salinitas di zona pesisir, strategi pemboran, dan anggaran hingga proyek siap dieksekusi."
+        "EN": "DRYNO provides reverse osmosis (RO) water filtration solutions tailored to your property's water source, quality, and daily consumption requirements.",
+        "ID": "DRYNO menyediakan solusi filtrasi air reverse osmosis (RO) yang disesuaikan dengan sumber air, kualitas air, dan kebutuhan konsumsi harian properti Anda."
       },
-      "image": "/images/service-4.jpg",
+      "image": "/images/service-ro-water-filter.jpg",
       "status": "Active",
       "includesEN": [
-        "Initial project assessment",
-        "Water requirement discussion",
-        "Site condition assessment",
-        "Ground Water investigation strategy",
-        "Drilling strategy",
-        "Technical recommendation",
-        "Project planning"
+        "Water quality assessment",
+        "Reverse osmosis filtration systems",
+        "Customized water treatment design",
+        "System installation and commissioning"
       ],
       "includesID": [
-        "Penilaian awal proyek",
-        "Analisis kebutuhan debit air",
-        "Evaluasi kondisi geologi tapak",
-        "Strategi investigasi geolistrik",
-        "Perencanaan metode pemboran",
-        "Rekomendasi teknis komprehensif",
-        "Perencanaan jadwal & anggaran"
+        "Analisis kualitas air",
+        "Sistem filtrasi reverse osmosis",
+        "Desain pengolahan air yang disesuaikan",
+        "Instalasi dan commissioning sistem"
       ],
       "casingTypes": [],
       "note": {
-        "EN": "",
-        "ID": ""
+        "EN": "Clean water. Engineered for your property.",
+        "ID": "Air bersih. Dirancang untuk properti Anda."
       },
       "disclaimer": {
         "EN": "",

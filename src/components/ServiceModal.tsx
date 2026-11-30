@@ -9,7 +9,7 @@ import {
   HiExclamationTriangle,
   HiChartBar,
   HiWrenchScrewdriver,
-  HiChatBubbleBottomCenterText,
+  HiFunnel,
   HiDocumentCheck,
   HiDocumentText,
   HiCog6Tooth,
@@ -21,7 +21,7 @@ export const serviceIcons: Record<string, React.ComponentType<{ className?: stri
   investigation: HiChartBar,
   drilling: HiWrenchScrewdriver,
   casing: HiCog6Tooth,
-  consultation: HiChatBubbleBottomCenterText,
+  ro: HiFunnel,
   sipa: HiDocumentCheck,
   npwpd: HiDocumentText,
 };
@@ -75,7 +75,7 @@ export default function ServiceModal({
         <p className="text-gray-600 text-sm leading-relaxed mb-4">{service.fullDesc[language] || service.shortDesc[language]}</p>
         {includes?.length > 0 && (
           <div className="mb-4">
-            <h4 className="text-xs font-bold text-gray-500 uppercase tracking-widest mb-2">{service.id === "consultation" ? meta.modalConsultation[language] : meta.modalScope[language]}</h4>
+            <h4 className="text-xs font-bold text-gray-500 uppercase tracking-widest mb-2">{service.id === "ro" ? meta.modalSolutions[language] : meta.modalScope[language]}</h4>
           <div className="grid sm:grid-cols-2 gap-2">
             {includes.map((x, i) => (
               <div key={i} className="flex gap-2 p-2.5 rounded-xl bg-gray-50 border text-xs font-semibold text-deep-navy">

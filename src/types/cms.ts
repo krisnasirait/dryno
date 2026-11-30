@@ -95,7 +95,7 @@ export interface ServicesSectionMeta {
   subtitle: BilingualText;
   modalScope: BilingualText;
   modalCasing: BilingualText;
-  modalConsultation: BilingualText;
+  modalSolutions: BilingualText;
   modalCta: BilingualText;
 }
 
